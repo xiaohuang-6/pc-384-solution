@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 0.004713046668854881, "objective": 0.004713046668854881, "improves_record": true, "error_interval": ["108261556467947225/22970609899403214848", "54130778233973625/11485304949701607424"], "signal_energy": "1", "message": "Certified strict improvement over the single-use record."}

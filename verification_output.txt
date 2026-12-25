@@ -1,0 +1,25 @@
+=== PC-384 Exact KKT & Probe Certification ===
+probe.json bytes      : 283
+A, B                  : 125265518321, 883819255555
+norm2 (= energy_num)  : 812519376650251971676107
+signal energy         : 1
+KKT residual e1       : -5.300e-119
+a, b                  : 0.962484038098628535628431, 0.018756088706780654317509
+a + 3b (j=3 dual)     : 1.018752304218970498580959 (> 1 => all j>=3 inactive)
+p0 = p2               : 0.019312093386522587809969499399
+p1                    : 0.961375813226954824380061001202
+lambda*               : 0.990573906662290242140161085666
+p* (global infimum)   : 0.00471304666885487892991945716704832
+p_probe (exact ray)   : 0.00471304666885487892991945716704832
+p_probe - p*          : 1.409098e-51
+record (50/10201)     : 0.00490148024703460445054406430742084
+abs improvement       : 0.000188433578179725520624607140
+rel improvement       : 3.84442186%
+checker objective     : 0.004713046668854881 (record: 0.004901480247034605)
+opt p* checker obj    : 0.004713046668854881 (exact match: True)
+3x3 det(M(0)) > 0     : True
+3x3 det(M(lam_lo)) >0 : True
+3x3 det(M(lam_hi)) <0 : True
+2x2 minor m01 < 0     : True (signature +, -, -)
+500 random probes     : max_global=0.926382650854, max_near=0.999999915279 (all <= 1)
+ALL CHECKS PASSED
